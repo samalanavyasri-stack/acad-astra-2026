@@ -1,1 +1,8 @@
-{"name":"acad-astra-2026","version":"11.3.0","private":true}
+{
+  "name": "acad-astra-2026",
+  "version": "12.5.1",
+  "private": true,
+  "dependencies": {
+    "xlsx": "0.18.5"
+  }
+}
